@@ -1,0 +1,1 @@
+"""Central scientific visualisation settings."""
